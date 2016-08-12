@@ -20,7 +20,7 @@ To send the request to the API, call:
     $response = $payment->create();
 ```
 
-##### 4. Check the payment result
+### Check the payment result
 If the payment is successful, you'll receive a response array like this:
 ```php
 Array
@@ -54,20 +54,12 @@ Array
 	    [yourPaymentReference] => 12345
 	)
 ```
-Also important to handle different exceptions in your code. See more details in our [wiki documentation](https://github.com/JudoPay/PhpSdk/wiki). 
+Your code will look like that. Also important to handle different exceptions in your code. See more details in our [Error handling section](Error-handling). 
 ```php
-    try {
         $response = $payment->create();
         if ($response['result'] === 'Success') {
             echo 'Payment succesful';
         } else {
             echo 'There were some problems while processing your payment';
         }
-    } catch (\Judopay\Exception\ValidationError $e) {
-        echo $e->getSummary();
-    } catch (\Judopay\Exception\ApiException $e) {
-        echo $e->getSummary();
-    } catch (\Exception $e) {
-        echo $e->getMessage();
-    }
 ```
