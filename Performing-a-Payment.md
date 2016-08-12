@@ -15,12 +15,15 @@ To make a new payment with full card details:
     );
 ```
 You can check on the required fields and the format of each field in the [Judopay REST API reference](https://www.judopay.com/docs/v5/api-reference/restful-api/#post-card-payment).
-To send the request to the API, call:
+And after that send the request to the API:
 ```php
     $response = $payment->create();
+    if ($response['result'] === 'Success') {
+        echo 'Payment succesful';
+    } else {
+        echo 'There were some problems while processing your payment';
+    }
 ```
-
-### Check the payment result
 If the payment is successful, you'll receive a response array like this:
 ```php
 Array
@@ -55,11 +58,3 @@ Array
 	)
 ```
 Your code will look like that. Also important to handle different exceptions in your code. See more details in our [Error handling section](Error-handling). 
-```php
-    $response = $payment->create();
-    if ($response['result'] === 'Success') {
-        echo 'Payment succesful';
-    } else {
-        echo 'There were some problems while processing your payment';
-    }
-```
