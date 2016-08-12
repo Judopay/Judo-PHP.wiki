@@ -56,10 +56,10 @@ Array
 ```
 Your code will look like that. Also important to handle different exceptions in your code. See more details in our [Error handling section](Error-handling). 
 ```php
-        $response = $payment->create();
-        if ($response['result'] === 'Success') {
-            echo 'Payment succesful';
-        } else {
-            echo 'There were some problems while processing your payment';
-        }
+    $response = $payment->create();
+    if ($response['result'] === 'Success') {
+        echo 'Payment succesful';
+    } else {
+        echo 'There were some problems while processing your payment';
+    }
 ```
