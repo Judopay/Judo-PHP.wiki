@@ -14,7 +14,7 @@ For example, to log debug messages to the file 'judopay.log' using Monolog:
 	        'apiToken' => 'your-token,
 	        'apiSecret' => 'your-secret',
 	        'judoId' => 'your-judo-id,
-		'logger' => $logger
+	        'logger' => $logger
 		)
 	);
 ```
