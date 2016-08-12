@@ -2,6 +2,7 @@
 - [Requirements](Requirements)
 - [Initializing the SDK](Initializing-the-SDK)
 - [Additional configuration](Additional-configuration)
+- [Error handling](Error-handling)
 
 ## Testing payments
 - [Payment](Performing-a-Payment)
