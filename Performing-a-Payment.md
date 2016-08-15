@@ -46,14 +46,14 @@ If the payment is successful, you'll receive a response array like this:
 ```php
 Array
 	(
-	    [receiptId] => 520882
+	    [receiptId] => xxxxxx
 	    [type] => Payment
 	    [createdAt] => 2014-08-18T16:28:39.6164+01:00
 	    [result] => Success
-	    [message] => AuthCode: 476590
-	    [judoId] => 100978394
-	    [merchantName] => Joe Bloggs
-	    [appearsOnStatementAs] => JudoPay/JoeBlo
+	    [message] => AuthCode: xxxxxx
+	    [judoId] => xxxxxxx
+	    [merchantName] => xxxxxxx
+	    [appearsOnStatementAs] => xxxxxx
 	    [originalAmount] => 1.01
 	    [netAmount] => 1.01
 	    [amount] => 1.01
@@ -62,13 +62,13 @@ Array
 	        (
 	            [cardLastfour] => 3436
 	            [endDate] => 1215
-	            [cardToken] => mw51OLKsXxm0J49qb5uVj6KJGNOgledk
+	            [cardToken] => xxxxxxx
 	            [cardType] => 1
 	        )
 	
 	    [consumer] => Array
 	        (
-	            [consumerToken] => n1uLVW6OirKhR693
+	            [consumerToken] => xxxxxxx
 	            [yourConsumerReference] => 12345
 	        )
 	
