@@ -1,3 +1,6 @@
+Check that you have [initialized the SDK](Initializing-the-SDK) before attempting to make a payment.
+
+##### Create payment
 To make a new payment with full card details:
 ```php
     $payment = $judopay->getModel('Payment');
@@ -15,7 +18,9 @@ To make a new payment with full card details:
     );
 ```
 You can check on the required fields and the format of each field in the [Judopay REST API reference](https://www.judopay.com/docs/v5/api-reference/restful-api/#post-card-payment).
-And after that send the request to the API:
+
+##### Check the payment result
+And after that you need to send the request to the API. Your code will look like that:
 ```php
     $response = $payment->create();
     if ($response['result'] === 'Success') {
@@ -57,4 +62,4 @@ Array
 	    [yourPaymentReference] => 12345
 	)
 ```
-Your code will look like that. Also important to handle different exceptions in your code. See more details in our [Error handling section](Error-handling). 
+Also important to handle different exceptions in your code. See more details in our [Error handling section](Error-handling). 
