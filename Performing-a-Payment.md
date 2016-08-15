@@ -45,34 +45,38 @@ And after that you need to send the request to the API. Your code will look like
 If the payment is successful, you'll receive a response array like this:
 ```php
 Array
-	(
-	    [receiptId] => xxxxxx
-	    [type] => Payment
-	    [createdAt] => 2014-08-18T16:28:39.6164+01:00
-	    [result] => Success
-	    [message] => AuthCode: xxxxxx
-	    [judoId] => xxxxxxx
-	    [merchantName] => xxxxxxx
-	    [appearsOnStatementAs] => xxxxxx
-	    [originalAmount] => 1.01
-	    [netAmount] => 1.01
-	    [amount] => 1.01
-	    [currency] => GBP
-	    [cardDetails] => Array
-	        (
-	            [cardLastfour] => 3436
-	            [endDate] => 1215
-	            [cardToken] => xxxxxxx
-	            [cardType] => 1
-	        )
-	
-	    [consumer] => Array
-	        (
-	            [consumerToken] => xxxxxxx
-	            [yourConsumerReference] => 12345
-	        )
-	
-	    [yourPaymentReference] => 12345
-	)
+(
+    [receiptId] => xxxxxxx
+    [yourPaymentReference] => 12345
+    [type] => Payment
+    [createdAt] => 2016-08-15T12:52:22.5536+01:00
+    [result] => Success
+    [message] => AuthCode: xxxxxx
+    [judoId] => xxxxxxxxxxx
+    [merchantName] => xxxxx
+    [appearsOnStatementAs] => xxxxxxx    
+    [originalAmount] => 1.01
+    [netAmount] => 1.01
+    [amount] => 1.01
+    [currency] => GBP
+    [cardDetails] => Array
+        (
+            [cardLastfour] => 3436
+            [endDate] => 1216
+            [cardToken] => xxxxxxxxxxxxxxx
+            [cardType] => 1
+        )
+
+    [consumer] => Array
+        (
+            [consumerToken] => xxxxxxxxxxxx
+            [yourConsumerReference] => 12345
+        )
+
+    [risks] => Array
+        (
+            [postCodeCheck] => UNKNOWN
+        )
+)
 ```
 **Also important to handle different exceptions in your code. See more details in our [Error handling section](Error-handling).**
