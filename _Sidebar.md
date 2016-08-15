@@ -12,7 +12,7 @@
 - [Token pre-authorization](Performing-a-Token-Pre-Authorization)
 - [Collection](Collecting-on-a-Pre-Authorization)
 - [Refund](Refund-a-Payment)
-- [Void](Voiding a Pre-Authorization)
+- [Void](Voiding-requests)
 
 ## Additional resources
 - [Listing receipts](Listing-Receipts)
