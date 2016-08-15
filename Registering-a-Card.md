@@ -1,9 +1,11 @@
 Check that you have [initialized the SDK](Initializing-the-SDK) before attempting to make a payment.
 
 ##### Registering new card
+Card registration is done through conducting a pre-authorization configured to reserve £1.01 in the customer’s bank account, which then can be [Voided](Voiding-requests) in order for transaction to not appear in the customer’s bank statement.
+
 In order to register new card you need to perform request with full card details:
 ```php
-    $registerCard = $judopay->getModel('Payment');
+    $registerCard = $judopay->getModel('RegisterCard');
     $registerCard->setAttributeValues(
         array(
             'judoId' => 'your_judo_id',
