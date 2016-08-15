@@ -1,1 +1,0 @@
-**Also important to handle different exceptions in your code. See more details in our [Error handling section](Error-handling).**
