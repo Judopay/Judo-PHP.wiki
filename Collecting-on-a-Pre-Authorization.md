@@ -1,17 +1,17 @@
-Collecting a pre-auth requires that you have the ```receiptId``` and ```amount``` of the pre-auth transaction. Check that you have [initialized the SDK](https://github.com/JudoPay/Judo-Android/wiki/Initializing-the-SDK) before attempting to make a transaction.
+Collecting a pre-auth requires that you have the ```receiptId``` and ```amount``` of the pre-auth transaction. Check that you have [initialized the SDK](Initializing-the-SDK) before attempting to make a transaction.
 
 ##### Creating new collection
 To collect pre-auth funds you need to create and fill Collection model:
 ```php
-//$responsePreauth - successful pre-authorization response
-$collection = $judopay->getModel('Collection');
-$collection->setAttributeValues(
-    array(
-        'receiptId' => $responsePreauth['receiptId'],
-        'yourPaymentReference' => 'xxxxxx',
-        'amount' => 10.00,
-    )
-);
+    //$responsePreauth - successful pre-authorization response
+    $collection = $judopay->getModel('Collection');
+    $collection->setAttributeValues(
+        array(
+            'receiptId' => $responsePreauth['receiptId'],
+            'yourPaymentReference' => 'xxxxxx',
+            'amount' => 10.00,
+        )
+    );
 ```
 You can check on the required fields and the format of each field in the [Judopay REST API reference](https://www.judopay.com/docs/v5/api-reference/restful-api/#post-collection).
 
