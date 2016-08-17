@@ -13,6 +13,7 @@
 - [Collection](Collecting-on-a-Pre-Authorization)
 - [Refund](Refund-a-Payment)
 - [Void](Voiding-requests)
+- [Making a WebPayment](Making-a-WebPayment)
 
 ## Additional resources
 - [Listing receipts](Listing-Receipts)
