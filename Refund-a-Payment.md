@@ -1,4 +1,4 @@
-Collecting a pre-auth requires that you have the ```receiptId``` and ```amount``` of the pre-auth transaction. Check that you have [initialized the SDK](Initializing-the-SDK) before attempting to make a transaction.
+Refunding a payment requires that you have the ```receiptId``` and ```amount``` of the pre-auth transaction. Check that you have [initialized the SDK](Initializing-the-SDK) before attempting to make a transaction.
 
 ##### Creating new refund
 To refund money you need to create and fill Refund model:
