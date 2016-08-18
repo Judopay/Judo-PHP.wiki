@@ -1,4 +1,4 @@
-Check that you have [initialized the SDK](Initializing-the-SDK) before attempting to make a transaction.
+Before you make a payment please check if your [SDK is initialized](Initializing-the-SDK).
 
 To list some kind of transaction you need to get valid model and then call ```all()``` function. It has 3 parameters:
  - $offset - The start point in the sorted list of records from which the results set will start
