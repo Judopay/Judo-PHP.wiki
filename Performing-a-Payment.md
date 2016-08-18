@@ -1,6 +1,6 @@
-Check that you have [initialized the SDK](Initializing-the-SDK) before attempting to make a payment.
+Before you make a payment please check if your [SDK is initialized](Initializing-the-SDK)
 
-##### Create payment
+##### Create a payment
 To make a new payment with full card details:
 ```php
     $payment = $judopay->getModel('Payment');
@@ -79,4 +79,4 @@ Array
         )
 )
 ```
-**Also important to handle different exceptions in your code. See more details in our [Error handling section](Error-handling).**
+**It is also important to handle different exceptions in your code. See our [Error handling section](Error-handling).**
