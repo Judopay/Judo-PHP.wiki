@@ -1,9 +1,9 @@
-Check that you have [initialized the SDK](Initializing-the-SDK) before attempting to make a payment.
+Before you make a payment please check if your [SDK is initialized](Initializing-the-SDK)
 
-##### Registering new card
-Card registration is done through conducting a pre-authorization configured to reserve £1.01 in the customer’s bank account, which then can be [Voided](Voiding-requests) in order for transaction to not appear in the customer’s bank statement.
+##### Registering a new card
+Card registration is done through conducting a pre-authorization configured to reserve £1.01 in the customer’s bank account, which then can be [Voided](Voiding-requests) in order for transaction not to appear in the customer’s bank statement.
 
-In order to register new card you need to perform request with full card details:
+In order to register a new card you need to perform the request with full card details:
 ```php
     $registerCard = $judopay->getModel('RegisterCard');
     $registerCard->setAttributeValues(
@@ -72,4 +72,4 @@ Array
 ```
 After that you need to save cardToken & consumerToken values to perform a [Token Payments](Performing-a-Token-Payment)
 
-**Also important to handle different exceptions in your code. See more details in our [Error handling section](Error-handling).**
+**It is also important to handle different exceptions in your code. See our [Error handling section](Error-handling).**
