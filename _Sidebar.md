@@ -8,6 +8,7 @@
 - [Payment](Performing-a-Payment)
 - [Pre-Authorization](Performing-a-Pre-authorization)
 - [Registering a card](Registering-a-Card)
+- [Saving a Card](Saving-a-Card)
 - [Token payment](Performing-a-Token-Payment)
 - [Token pre-authorization](Performing-a-Token-Pre-Authorization)
 - [Collection](Collecting-on-a-Pre-Authorization)
