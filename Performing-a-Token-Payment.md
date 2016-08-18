@@ -1,7 +1,7 @@
-Check that you have [initialized the SDK](Initializing-the-SDK) before attempting to make a payment.
+Before you make a payment please check if your [SDK is initialized](Initializing-the-SDK)
 
-##### Create token payment
-To make a new token payment you need to have valid Card and Consumer Tokens. They could be obtained after any [successful payment](Performing-a-Payment) or [card registration](Registering-a-Card). To perform token payment you need to put them in TokenPayment model:
+##### Create a token payment
+To make a new token payment you need to have valid Card and Consumer Tokens. They could be obtained after any [successful payment](Performing-a-Payment) or [card registration](Registering-a-Card). To perform a token payment you need to put them in TokenPayment model:
 ```php
     //$responseRegisterCard - successfull RegisterCard response
     $tokenPayment = $judopay->getModel('TokenPayment');
@@ -21,7 +21,7 @@ To make a new token payment you need to have valid Card and Consumer Tokens. The
 You can check on the required fields and the format of each field in the [Judopay REST API reference](https://www.judopay.com/docs/v5/api-reference/restful-api/#post-token-payment).
 
 ##### Check the payment result
-And after that you need to send the request to the API. Your code will look like that:
+And after that, you need to send the request to the API. Your code will look like that:
 ```php
     $response = $tokenPayment->create();
     if ($response['result'] === 'Success') {
@@ -62,4 +62,4 @@ Array
         )
 )
 ```
-**Also important to handle different exceptions in your code. See more details in our [Error handling section](Error-handling).**
+**It is also important to handle different exceptions in your code. See our [Error handling section](Error-handling).**
