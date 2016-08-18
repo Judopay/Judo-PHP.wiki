@@ -1,7 +1,7 @@
-JudoResponsive allows you to easily accept card payments within your WebApp. judoResponsive supports both desktop and mobile devices, eases your PCI-DSS compliance, and includes additional card holder verification using Post-code verification and 3D secure. 
+JudoResponsive allows you to easily accept card payments within your WebApp. judoResponsive supports both desktop and mobile devices and make your PCI-DSS compliance easier. It also includes additional card holder verification using Post-code verification and 3D secure. 
 
 ### Configuration Checklist
-* You need to have set up the "Success" and "Cancel" urls for your application. As you'd expect we return your user to the success url upon successful payment, and the cancel url if they abort the payment process.
+* You need to set up the "Success" and "Cancel" urls for your application and as it might be expected the app will return the success url if the payment is successful and the cancel url if the payment is aborted.
 * Your API token needs to have the permissions to "create" web payments, you can edit these permissions on the application configuration screen within our [merchant dashboard](https://portal.judopay.com)
 
 ### Provisioning the web payment
@@ -62,7 +62,7 @@ You should then dispatch your user to our server using a POST request, this can 
 ```
 
 ### Capturing the returned information
-If the user's payment was successful we'll return them to your success url using a POST request. Included in this POST request are the following form fields :
+If the user's payment was successful we would return them to your success url using a POST request. Included in this POST request are the following form fields :
 
 **Reference** - this is our reference for the web payment.
 
@@ -74,7 +74,7 @@ Please note that you **cannot** retreive the CardToken later, if you wish to use
 
 ### Verifying the payment
 
-Finally you should always verify the payment outcome using the JudoPay API, this protects you from request tampering.
+Finally you should always verify the payment outcome using the JudoPay API, this will protect you from the request tampering.
 
 ```PHP
 // Create an instance of the WebPayment Transaction model (as web payments can either be payments or preauths we have a superclass called transaction). 
