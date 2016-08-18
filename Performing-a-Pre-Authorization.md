@@ -1,4 +1,4 @@
-Check that you have [initialized the SDK](Initializing-the-SDK) before attempting to make a payment.
+Before you make a payment please check if your [SDK is initialized](Initializing-the-SDK)
 
 ##### Create pre-authorization
 To make a new pre-authorization with full card details:
@@ -20,7 +20,7 @@ To make a new pre-authorization with full card details:
 You can check on the required fields and the format of each field in the [Judopay REST API reference](https://www.judopay.com/docs/v5/api-reference/restful-api/#post-pre-authorization).
 
 ##### Validating the pre-authorization
-If you need to check a pre-authorization before actually processing you can send validate request and we'll perform our internal checks without sending it to consumer's bank.
+If you need to check a pre-authorization before actually processing you can send validate request and we'll perform our internal checks without sending it to the consumer's bank.
 
 ```php
     $response = $preauth->validate();
@@ -81,4 +81,4 @@ Array
 
 )
 ```
-**Also important to handle different exceptions in your code. See more details in our [Error handling section](Error-handling).** 
+**It is also important to handle different exceptions in your code. See our [Error handling section](Error-handling).**
