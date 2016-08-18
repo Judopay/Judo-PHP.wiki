@@ -1,7 +1,7 @@
-Collecting a pre-auth requires that you have the ```receiptId``` and ```amount``` of the pre-auth transaction. Check that you have [initialized the SDK](Initializing-the-SDK) before attempting to make a transaction.
+Collecting a pre-auth requires that you have the ```receiptId``` and ```amount``` of the pre-auth transaction. Before you make a payment please check if your [SDK is initialized](Initializing-the-SDK).
 
-##### Creating new collection
-To collect pre-auth funds you need to create and fill Collection model:
+##### Creating a new collection
+To collect a pre-auth funds you need to create and fill Collection model:
 ```php
     //$responsePreauth - successful pre-authorization response
     $collection = $judopay->getModel('Collection');
@@ -71,4 +71,4 @@ Array
         )
 )
 ```
-**Also important to handle different exceptions in your code. See more details in our [Error handling section](Error-handling).** 
+**It is also important to handle different exceptions in your code. See our [Error handling section](Error-handling).**
