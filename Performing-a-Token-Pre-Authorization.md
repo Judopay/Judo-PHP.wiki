@@ -1,7 +1,7 @@
-Check that you have [initialized the SDK](Initializing-the-SDK) before attempting to make a payment.
+Before you make a payment please check if your [SDK is initialized](Initializing-the-SDK)
 
 ##### Create token pre-authorization
-To make a new token pre-authorization you need to have valid Card and Consumer Tokens. They could be obtained after any [successful payment](Performing-a-Payment) or [card registration](Registering-a-Card). To perform token pre-authorization you need to put them in TokenPayment model:
+To make a new token pre-authorization you need to have valid Card and Consumer Tokens. They could be obtained after any [successful payment](Performing-a-Payment) or [card registration](Registering-a-Card). To perform a token pre-authorization you need to put them in TokenPayment model:
 ```php
     //$responseRegisterCard - successfull RegisterCard response
     $tokenPreauth = $judopay->getModel('TokenPreauth');
@@ -21,7 +21,7 @@ To make a new token pre-authorization you need to have valid Card and Consumer T
 You can check on the required fields and the format of each field in the [Judopay REST API reference](https://www.judopay.com/docs/v5/api-reference/restful-api/#post-token-pre-authorization).
 
 ##### Check the result
-And after that you need to send the request to the API. Your code will look like that:
+And after that, you need to send the request to the API. Your code will look like that:
 ```php
     $response = $tokenPreauth->create();
     if ($response['result'] === 'Success') {
@@ -63,4 +63,4 @@ Array
         )
 )
 ```
-**Also important to handle different exceptions in your code. See more details in our [Error handling section](Error-handling).**
+**It is also important to handle different exceptions in your code. See our [Error handling section](Error-handling).**
