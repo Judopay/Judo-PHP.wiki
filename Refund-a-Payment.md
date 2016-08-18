@@ -1,6 +1,6 @@
-Refunding a payment requires that you have the ```receiptId``` and ```amount``` of the pre-auth transaction. Check that you have [initialized the SDK](Initializing-the-SDK) before attempting to make a transaction.
+Before you make a payment please check if your [SDK is initialized](Initializing-the-SDK).
 
-##### Creating new refund
+##### Creating a new refund
 To refund money you need to create and fill Refund model:
 ```php
     //$responsePayment - successful payment response
@@ -71,4 +71,4 @@ Array
         )
 )
 ```
-**Also important to handle different exceptions in your code. See more details in our [Error handling section](Error-handling).** 
+**It is also important to handle different exceptions in your code. See our [Error handling section](Error-handling).**
