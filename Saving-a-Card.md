@@ -1,9 +1,9 @@
-Check that you have [initialized the SDK](Initializing-the-SDK) before attempting to make a payment.
+Before you make a payment please check if your [SDK is initialized](Initializing-the-SDK)
 
-Card saving is done like a [card registration](Register-a-Card) with a difference that it's done without a hold of £1.01 in the customer’s bank account. You should select this method if you want to just save the card and verify it only on a future use.
+Card saving is done in a same way as a [card registration](Register-a-Card) but there is a difference - it's done without a hold of £1.01 in the customer’s bank account. You should select this method if you want just to save the card and verify it only in a future use.
 
 ##### Saving new card
-In order to save new card you need to perform request with full card details:
+In order to save a new card you need to perform the request with full card details:
 ```php
     $saveCard = $judopay->getModel('SaveCard');
     $saveCard->setAttributeValues(
@@ -68,4 +68,4 @@ Array
 ```
 After that you need to save ```cardToken``` and ```consumerToken``` values to perform a [Token Payments](Performing-a-Token-Payment) or [Token Pre-auth](https://github.com/JudoPay/PhpSdk/wiki/Performing-a-Token-Pre-Authorization).
 
-**Also important to handle different exceptions in your code. See more details in our [Error handling section](Error-handling).**
+**It is also important to handle different exceptions in your code. See our [Error handling section](Error-handling).**
