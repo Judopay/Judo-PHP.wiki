@@ -1,7 +1,7 @@
 JudoResponsive allows you to easily accept card payments within your WebApp. judoResponsive supports both desktop and mobile devices and make your PCI-DSS compliance easier. It also includes additional card holder verification using Post-code verification and 3D secure. 
 
 ### Configuration Checklist
-* You need to set up the "Success" and "Cancel" urls for your application and as it might be expected the app will return the success url if the payment is successful and the cancel url if the payment is aborted.
+* You need to configure the "Success" and "Cancel" urls for your application and as it might be expected the app will return the success url if the payment is successful and the cancel url if the payment is aborted.
 * Your API token needs to have the permissions to "create" web payments, you can edit these permissions on the application configuration screen within our [merchant dashboard](https://portal.judopay.com)
 
 ### Provisioning the web payment
@@ -62,7 +62,7 @@ You should then dispatch your user to our server using a POST request, this can 
 ```
 
 ### Capturing the returned information
-If the user's payment was successful we would return them to your success url using a POST request. Included in this POST request are the following form fields :
+Whether payment was successful system returns to pre-configured success url using a POST request. Included in this POST request are the following form fields :
 
 **Reference** - this is our reference for the web payment.
 
