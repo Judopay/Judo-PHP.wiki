@@ -3,7 +3,7 @@ In version 2.0 we changed error model and added couple of new models.
 
 We decreased amount of Exceptions to two:
  - Local validation error (ValidationError)
- - ApiException which araise when Judo REST API returns error.
+ - ApiException which arise when Judo REST API returns error.
 
 So at first you need to update your error handling principle. See example at [Error handling](https://github.com/JudoPay/PhpSdk/wiki/Error-handling).
 
