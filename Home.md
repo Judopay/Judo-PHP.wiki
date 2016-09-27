@@ -1,5 +1,5 @@
 # Judopay PHP SDK 
-Welcome to the Judo PHP SDK wiki! Currently under construction. Apologies for the inconvenience.
+Welcome to the Judo PHP SDK wiki!
 
 The JudoPay SDK provides you with ability to integrate card payments into your PHP project. Judo's SDK enables a faster, simpler and more secure payment experience within your app.
 
