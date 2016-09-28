@@ -1,3 +1,5 @@
+## Integration
+
 ## Setup
 - [Requirements](Requirements)
 - [Initializing the SDK](Initializing-the-SDK)
