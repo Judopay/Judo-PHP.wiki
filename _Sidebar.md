@@ -1,7 +1,7 @@
 ## Integration
+- [Requirements](Requirements)
 
 ## Setup
-- [Requirements](Requirements)
 - [Initializing the SDK](Initializing-the-SDK)
 - [Logging](Logging)
 - [Error handling](Error-handling)
