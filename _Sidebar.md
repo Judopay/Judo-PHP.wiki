@@ -1,5 +1,6 @@
 ## Integration
 - [Requirements](Requirements)
+- [Composer](Composer)
 
 ## Setup
 - [Initializing the SDK](Initializing-the-SDK)
