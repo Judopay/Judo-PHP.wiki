@@ -5,6 +5,7 @@ To start using the SDK, create a new Judopay object with your API credentials:
             'apiToken' => 'your-token,
             'apiSecret' => 'your-secret',
             'judoId' => 'your-judo-id',
+            //Set to true on production, defaults to false which is the sandbox
             'useProduction' => true
         )
     );
