@@ -4,8 +4,8 @@
 
 ## Setup
 - [Initializing the SDK](Initializing-the-SDK)
-- [Error handling](Error-handling)
 - [Logging](Logging)
+- [Error handling](Error-handling)
 
 ## Testing payments
 - [Payment](Performing-a-Payment)
