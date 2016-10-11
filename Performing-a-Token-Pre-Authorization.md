@@ -18,7 +18,7 @@ To make a new token pre-authorization you need to have valid Card and Consumer T
         )
     );
 ```
-**Note:** Please make sure that the Consumer Reference used and the card token matches the ones used when the card token was originally generated. Remember to assigns a unique payment reference for each payment requested.
+**Note:** Please make sure that the Consumer Reference used and the card token matches the ones used when the card token was originally generated. Remember to assign a unique payment reference for each payment requested.
 
 You can check on the required fields and the format of each field in the [Judopay REST API reference](https://www.judopay.com/docs/version-52/api/restful-api/#post-token-pre-authorization).
 
