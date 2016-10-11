@@ -19,7 +19,7 @@ In order to save a new card you need to perform the request with full card detai
 ```
 **Note:** Please make sure that you are using a unique Consumer Reference for each different consumer, and a unique Payment Reference for each transaction.
 
-You can check on the required fields and the format of each field in the [Judopay REST API reference](https://www.judopay.com/docs/v5/api-reference/restful-api/#post-save-a-card).
+You can check on the required fields and the format of each field in the [Judopay REST API reference](https://www.judopay.com/docs/version-52/api/restful-api/#post-save-a-card).
 
 ##### Check the result
 After you fill SaveCard model you need to send the request to the API. Your code will look like that:
