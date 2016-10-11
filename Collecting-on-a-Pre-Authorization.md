@@ -13,7 +13,7 @@ To collect a pre-auth funds you need to create and fill Collection model:
         )
     );
 ```
-You can check on the required fields and the format of each field in the [Judopay REST API reference](https://www.judopay.com/docs/v5/api-reference/restful-api/#post-collection).
+You can check on the required fields and the format of each field in the [Judopay REST API reference](https://www.judopay.com/docs/version-52/api/restful-api/#post-collection).
 
 ##### Validating the collection
 If you need to check a collection before actually processing you can send validate request and we'll perform our internal checks without sending it to consumer's bank.
