@@ -13,7 +13,7 @@ At first you need to create and fill Void model:
         )
     );
 ```
-You can check on the required fields and the format of each field in the [Judopay REST API reference](https://www.judopay.com/docs/v5/api-reference/restful-api/#post-void).
+You can check on the required fields and the format of each field in the [Judopay REST API reference](https://www.judopay.com/docs/version-52/api/restful-api/#post-void).
 
 ##### Check the void result
 And after that you need to send the request to the API. Your code will look like that:
