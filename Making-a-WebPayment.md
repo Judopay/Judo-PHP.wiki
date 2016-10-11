@@ -50,6 +50,7 @@ $webpaymentDetails = $payment->create();
 $theWebPaymentReference = $webpaymentDetails["reference"]
 $formPostUrl = $webpaymentDetails["postUrl"]
 ```
+**Note:** Please make sure that you are using a unique Consumer Reference for each different consumer, and a unique Payment Reference for each transaction.
 
 ### Dispatching your user to judo  
 You should then dispatch your user to our server using a POST request, this can be done easily by wrapping your "Pay Now" button in a form as follows:
