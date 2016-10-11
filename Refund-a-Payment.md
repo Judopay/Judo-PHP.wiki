@@ -13,7 +13,7 @@ To refund money you need to create and fill Refund model:
         )
     );
 ```
-You can check on the required fields and the format of each field in the [Judopay REST API reference](https://www.judopay.com/docs/v5/api-reference/restful-api/#post-refund).
+You can check on the required fields and the format of each field in the [Judopay REST API reference](https://www.judopay.com/docs/version-52/api/restful-api/#post-refund).
 
 ##### Validating the refund
 If you need to check a refund before actually processing you can send validate request and we'll perform our internal checks without sending it to consumer's bank.
