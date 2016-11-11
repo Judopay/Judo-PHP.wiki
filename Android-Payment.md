@@ -72,7 +72,7 @@ If the payment is successful, you'll receive a response array like this:
 Array
 (
     [receiptId] => xxxxxxx
-    [yourPaymentReference] => 12345
+    [yourPaymentReference] => xxxxxxxxxxxxxxxxxxxxxx
     [type] => Payment
     [createdAt] => 2016-08-15T12:52:22.5536+01:00
     [result] => Success
@@ -95,13 +95,9 @@ Array
     [consumer] => Array
         (
             [consumerToken] => xxxxxxxxxxxx
-            [yourConsumerReference] => 12345
+            [yourConsumerReference] => xxxxxxxxxxxx
         )
-
-    [risks] => Array
-        (
-            [postCodeCheck] => UNKNOWN
-        )
+    [walletType]: 2
 )
 ```
 **It is also important to handle different exceptions in your code. See our [Error handling section](Error-handling).**
