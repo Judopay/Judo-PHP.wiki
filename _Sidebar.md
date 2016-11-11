@@ -9,6 +9,7 @@
 
 ## Testing payments
 - [Payment](Performing-a-Payment)
+- [Android Payment](Android-Payment)
 - [Pre-Authorization](Performing-a-Pre-authorization)
 - [Registering a card](Registering-a-Card)
 - [Saving a Card](Saving-a-Card)
