@@ -1,7 +1,7 @@
 Before you make a payment please check if your [SDK is initialized](Initializing-the-SDK)
 
 ##### Create a payment
-To make a new payment with full card details:
+To make a new payment with full wallet details that you received from mobile app:
 ```php
     $payment = $judopay->getModel('ApplePayment');
     $payment->setAttributeValues(
@@ -50,19 +50,6 @@ To make a new payment with full card details:
 );
 ```
 **Note:** Please make sure that you are using a unique Consumer Reference for each different consumer, and a unique Payment Reference for each transaction.
-
-##### Validating the payment
-If you need to check a payment before actually processing you can send validate request and we'll perform our internal checks without sending it to consumer's bank.
-
-```php
-    $response = $payment->validate();
-    if ($response['code'] === 20) {
-        echo 'Validation passed successfully.';
-    } else {
-        echo 'There were some problems while processing your request';
-    }
-```
-_Please note we can only check the card payment against our own systems. Your payment may still be declined by your consumer's issuing bank._
 
 ##### Check the payment result
 And after that you need to send the request to the API. Your code will look like that:
