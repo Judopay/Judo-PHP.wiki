@@ -85,7 +85,6 @@ Array
             [cardToken] => "xxxxxxxxxxxxxxx"
             [cardType] => 1
         )
-
     [consumer] => Array
         (
             [consumerToken] => xxxxxxxxxxxx
