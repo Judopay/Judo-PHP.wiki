@@ -17,7 +17,7 @@ When a user of your mobile app performs an action that triggers a payment on you
    );
    ```
 
-4. Make a payment with the card details
+4. Include the DeviceDNA field in the request when performing a payment
    ```php
    $payment = $judopay->getModel('Payment');
    $payment->setAttributeValues(
