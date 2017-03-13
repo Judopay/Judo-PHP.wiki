@@ -1,9 +1,9 @@
-The Judopay platform uses a unique Device ID for recognizing a mobile device and preventing fraud in real-time.
+The Judopay platform uses a unique Device ID for recognizing a mobile device and real-time fraud prevention.
 
-When the user performs an action from your mobile app that triggers a payment on your backend, you should gather the Device ID from the mobile device send it up to your backend and to include with the request to Judo. This guide will explain the steps.
+When a user of your mobile app performs an action that triggers a payment on your backend, you should gather the Device ID from the mobile device send it up to your backend to include with the request to Judo. This guide will explain the steps.
 
-1. Depending on your mobile app, follow the guide for integrating DeviceDNA for iOS or Android.
+1. Depending on your mobile app, follow the getting started guide for integrating DeviceDNA for iOS or Android.
 
-2. With the `deviceIdentifier`, `key` and `value` send these values up to your API.
+2. With the `deviceIdentifier`, `key` and `value` returned, send these values up to your API.
 
-3. Create a payment request and include the strings in the `clientDetails` section.
+3. Create a payment request and include the strings in the `clientDetails` section
