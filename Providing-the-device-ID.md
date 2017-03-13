@@ -1,4 +1,4 @@
-The Judopay platform uses a unique Device ID for recognizing a mobile device for real-time fraud prevention.
+The Judopay platform uses a unique Device ID to identify a mobile device for real-time fraud prevention.
 
 When a user of your mobile app performs an action that triggers a payment on your backend, you should gather the Device ID from the mobile device and send it to your backend to include with the payment request to Judopay. This guide explains the steps.
 
