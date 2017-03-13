@@ -7,34 +7,35 @@ When a user of your mobile app performs an action that triggers a payment on you
 2. With the `deviceIdentifier`, `key` and `value` returned, send these values up to your API.
 
 3. Initialize the SDK by creating a Judopay object with your app credentials:
-```php
-    $judopay = new \Judopay(
-        array(
-            'apiToken' => '<TOKEN>',
-            'apiSecret' => '<SECRET>',
-            'judoId' => '<JUDO_ID>'
-        )
-    );
-```
+   ```php
+   $judopay = new \Judopay(
+       array(
+           'apiToken' => '<TOKEN>',
+           'apiSecret' => '<SECRET>',
+           'judoId' => '<JUDO_ID>'
+       )
+   );
+   ```
 
 4. Make a payment with the card details
-```php
-    $payment = $judopay->getModel('Payment');
-    $payment->setAttributeValues(
-        array(
-            'judoId' => '<JUDO_ID>',
-            'yourConsumerReference' => '<CONSUMER_REFERENCE>',
-            'yourPaymentReference' => '<PAYMENT_REFERENCE>',
-            'amount' => 1.01,
-            'currency' => 'GBP',
-            'cardNumber' => '4976000000003436',
-            'expiryDate' => '12/15',
-            'cv2' => 452,
-            'clientDetails' => array(
-                'key' => $key,
-                'value' => $value,
-                'deviceIdentifier' => $deviceIdentifier
-            )
-        )
-    );
-```
+   ```php
+   $payment = $judopay->getModel('Payment');
+   $payment->setAttributeValues(
+       array(
+           'judoId' => '<JUDO_ID>',
+           'yourConsumerReference' => '<CONSUMER_REFERENCE>',
+           'yourPaymentReference' => '<PAYMENT_REFERENCE>',
+           'amount' => 1.01,
+           'currency' => 'GBP',
+           'cardNumber' => '4976000000003436',
+           'expiryDate' => '12/15',
+           'cv2' => 452,
+           'clientDetails' => 
+               array(
+                   'key' => $key,
+                   'value' => $value,
+                   'deviceIdentifier' => $deviceIdentifier
+               )
+       )
+   );
+   ```
