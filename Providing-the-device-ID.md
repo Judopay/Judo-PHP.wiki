@@ -6,18 +6,7 @@ When a user of your mobile app performs an action that triggers a payment on you
 
 2. With the `deviceIdentifier`, `key` and `value` returned, send these values up to your API.
 
-3. Initialize the SDK by creating a Judopay object with your app credentials:
-   ```php
-   $judopay = new \Judopay(
-       array(
-           'apiToken' => '<TOKEN>',
-           'apiSecret' => '<SECRET>',
-           'judoId' => '<JUDO_ID>'
-       )
-   );
-   ```
-
-4. Include the DeviceDNA fields in the `clientDetails` model when performing a payment
+3. Include the DeviceDNA fields in the `clientDetails` model when performing a payment
    ```php
    $payment = $judopay->getModel('Payment');
    $payment->setAttributeValues(
