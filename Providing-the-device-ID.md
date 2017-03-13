@@ -17,7 +17,7 @@ When a user of your mobile app performs an action that triggers a payment on you
     );
 ```
 
-##### 3. Make a new payment with full card details:
+3. Make a payment with the card details
 ```php
     $payment = $judopay->getModel('Payment');
     $payment->setAttributeValues(
