@@ -6,7 +6,7 @@
 - [Initializing the SDK](Initializing-the-SDK)
 - [Logging](Logging)
 - [Error handling](Error-handling)
-- [Providing the device ID](Providing-the-device-ID)
+- [JudoShield integration](JudoShield-integration)
 
 ## Testing payments
 - [Payment](Performing-a-Payment)
