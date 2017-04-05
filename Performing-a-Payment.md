@@ -21,19 +21,6 @@ To make a new payment with full card details:
 
 You can check on the required fields and the format of each field in the [Judopay REST API reference](https://www.judopay.com/docs/version-52/api/restful-api/#post-card-payment).
 
-##### Validating the payment
-If you need to check a payment before actually processing you can send validate request and we'll perform our internal checks without sending it to consumer's bank.
-
-```php
-    $response = $payment->validate();
-    if ($response['code'] === 20) {
-        echo 'Validation passed successfully.';
-    } else {
-        echo 'There were some problems while processing your request';
-    }
-```
-_Please note we can only check the card payment against our own systems. Your payment may still be declined by your consumer's issuing bank._
-
 ##### Check the payment result
 And after that you need to send the request to the API. Your code will look like that:
 ```php
