@@ -21,19 +21,6 @@ To make a new pre-authorization with full card details:
 
 You can check on the required fields and the format of each field in the [Judopay REST API reference](https://www.judopay.com/docs/version-52/api/restful-api/#post-pre-authorization).
 
-##### Validating the pre-authorization
-If you need to check a pre-authorization before actually processing you can send validate request and we'll perform our internal checks without sending it to the consumer's bank.
-
-```php
-    $response = $preauth->validate();
-    if ($response['code'] === 20) {
-        echo 'Validation passed successfully.';
-    } else {
-        echo 'There were some problems while processing your request';
-    }
-```
-_Please note we can only check the card payment against our own systems. Your payment may still be declined by your consumer's issuing bank._
-
 ##### Check the pre-authorization result
 And after that you need to send the request to the API. Your code will look like that:
 ```php
