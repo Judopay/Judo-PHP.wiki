@@ -15,19 +15,6 @@ To collect a pre-auth funds you need to create and fill Collection model:
 ```
 You can check on the required fields and the format of each field in the [Judopay REST API reference](https://www.judopay.com/docs/version-52/api/restful-api/#post-collection).
 
-##### Validating the collection
-If you need to check a collection before actually processing you can send validate request and we'll perform our internal checks without sending it to consumer's bank.
-
-```php
-    $response = $collection->validate();
-    if ($response['code'] === 20) {
-        echo 'Validation passed successfully.';
-    } else {
-        echo 'There were some problems while processing your request';
-    }
-```
-_Please note we can only check the card payment against our own systems. Your payment may still be declined by your consumer's issuing bank._
-
 ##### Check the collection result
 And after that you need to send the request to the API. Your code will look like that:
 ```php
