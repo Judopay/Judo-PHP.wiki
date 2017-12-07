@@ -12,8 +12,7 @@ In order to save a new card you need to perform the request with full card detai
             'yourConsumerReference' => 'xxxxxx',
             'yourPaymentReference' => 'xxxxxx',
             'cardNumber' => 'xxxxxxxxxxxxxxxxxxxxx',
-            'expiryDate' => 'xx/xx',
-            'cv2' => xxxx
+            'expiryDate' => 'xx/xx'
         )
     );
 ```
