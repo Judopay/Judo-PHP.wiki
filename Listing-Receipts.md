@@ -9,6 +9,7 @@ Models that has listing available are:
  - Transaction
  - Payment
  - Preauth
+ - Collection
  - Refund
 
 ##### Example: list payments
