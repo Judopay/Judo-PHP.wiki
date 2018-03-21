@@ -4,7 +4,7 @@ Voiding a pre-auth requires that you have the ```receiptId``` and ```amount``` o
 At first you need to create and fill Void model:
 ```php
     //$responsePreauth - successful pre-authorization response
-    $void = $judopay->getModel('Void');
+    $void = $judopay->getModel('VoidTransaction');
     $void->setAttributeValues(
         array(
             'judoId' => 'xxxxxxxxx',
