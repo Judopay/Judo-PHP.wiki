@@ -1,7 +1,7 @@
 Installation of the SDK is implemented via the Composer package manager. Add the judopay package to your composer.json file:
 ```json
     "require": {
-        "judopay/judopay-sdk": "4.0.0"
+        "judopay/judopay-sdk": "4.4.0"
     }
 ```
 And then execute:
